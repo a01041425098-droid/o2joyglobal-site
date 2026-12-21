@@ -31,7 +31,7 @@ The original priced spec sheets and the Korean product guide are NOT included in
 GitHub Pages, branch `main`, folder `/ (root)`. No CNAME.
 
 When `o2joyglobal.com` is purchased, the DNS checklist is in the handoff report and in
-`docs/DNS-o2joyglobal.md` (not published in `site/`).
+`docs/DNS-o2joyglobal.md`.
 
 ## Source workspace
 
