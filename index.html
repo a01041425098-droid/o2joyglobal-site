@@ -565,6 +565,7 @@ h2.sec-title{font-family:var(--serif);font-weight:600;font-size:clamp(34px,3.5vw
 /* ---------- Responsive ---------- */
 @media (max-width:1080px){
   .hero-inner{grid-template-columns:1fr;gap:46px;padding-top:58px}
+  .hero-copy{min-width:0} /* let long CJK phrases (html[lang=ja] word-break:auto-phrase) wrap inside the single column */
   .hero-visual{max-width:720px}
   .hero h1{font-size:clamp(40px,6.2vw,60px)}
   .section-head{grid-template-columns:1fr;gap:18px;align-items:start}
