@@ -8,8 +8,8 @@
 <meta name="theme-color" content="#0A1F33">
 <link rel="canonical" href="https://o2joyglobal.com/">
 <link rel="alternate" hreflang="en" href="https://o2joyglobal.com/">
-<link rel="alternate" hreflang="ja" href="https://o2joyglobal.com/?lang=ja">
-<link rel="alternate" hreflang="es" href="https://o2joyglobal.com/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://o2joyglobal.com/ja/">
+<link rel="alternate" hreflang="es" href="https://o2joyglobal.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://o2joyglobal.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="O2JOY Global">
@@ -1401,15 +1401,16 @@ body.drawer-open .toast{right:calc(min(478px,100vw) + 20px)}
 
   function setLang(lang, keepUrl) {
     if (lang !== 'en' && lang !== 'ja' && lang !== 'es') lang = 'en';
+    /* One static page per language: switch by navigating to /, /ja/ or /es/ */
+    var p = window.location.pathname || '/';
+    var cur = /^\/ja(\/|$)/.test(p) ? 'ja' : (/^\/es(\/|$)/.test(p) ? 'es' : 'en');
+    if (lang !== cur) {
+      window.location.href = (lang === 'en' ? '/' : '/' + lang + '/') + window.location.hash;
+      return;
+    }
     state.lang = lang;
     applyI18n();
     renderCart();
-    try {
-      if (!keepUrl && window.history && window.history.replaceState) {
-        var url = window.location.pathname + (lang === 'en' ? '' : '?lang=' + lang) + window.location.hash;
-        window.history.replaceState(null, '', url);
-      }
-    } catch (e) { /* file:// */ }
   }
 
   /* ------------------------------------------------------------ toast */
@@ -1846,9 +1847,20 @@ body.drawer-open .toast{right:calc(min(478px,100vw) + 20px)}
 
   /* ------------------------------------------------------------ init */
   (function init() {
-    var lang = 'en';
+    /* Static language pages: / = en, /ja/ = ja, /es/ = es. Old ?lang=ja|es links redirect to the static page. */
+    var pathLang = (function () {
+      var p = window.location.pathname || '/';
+      if (/^\/ja(\/|$)/.test(p)) return 'ja';
+      if (/^\/es(\/|$)/.test(p)) return 'es';
+      return 'en';
+    })();
+    var lang = pathLang;
     try {
       var lp = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+      if ((lp === 'ja' || lp === 'es') && lp !== pathLang) {
+        window.location.replace('/' + lp + '/' + window.location.hash);
+        return;
+      }
       if (lp === 'ja' || lp === 'es' || lp === 'en') lang = lp;
     } catch (e) { }
     state.lang = lang;

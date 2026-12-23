@@ -11,7 +11,7 @@
 - Email: a01041425098@gmail.com
 - Company line: 1522-1506 (Korea)
 - Website: https://o2joyglobal.com/
-- Languages: English (https://o2joyglobal.com/), 日本語 (https://o2joyglobal.com/?lang=ja), Español (https://o2joyglobal.com/?lang=es)
+- Languages: English (https://o2joyglobal.com/), 日本語 (https://o2joyglobal.com/ja/), Español (https://o2joyglobal.com/es/) — each is a separate static page with its own canonical URL; the product spec sheets (PDF) are in English
 - Manufacturing: designed, welded, inspected and pressure-tested at the company's own plant in Daejeon
 - Reply time: within 1 business day (KST)
 
