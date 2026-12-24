@@ -11,7 +11,8 @@ O2JOY CHAMELEON, O2JOY I-OXY / Pre-OXY, OXYPET and the O2BOT (SB-OB-03S) self-se
 - Price-free English spec sheets: `assets/spec-sheets/*-noprice.pdf` (3 files) linked from each product card and the footer
 - SEO / AI search: canonical, hreflang en/ja/es/x-default, OpenGraph, JSON-LD (Organization, WebSite, Product ×4
   with no offers/price fields), `robots.txt`, `sitemap.xml`, `llms.txt`
-- Only held approvals are stated: KC / RRA EMC registration R-R-S9Z-O2JOY (not a medical device certification)
+- Only held approvals are stated, each against its own model: KC / RRA EMC registration R-R-S9Z-O2JOY (O2JOY series — CHAMELEON, I-OXY / Pre-OXY, OXYPET; issued 2026-12-11; test report OT-26N-RER-068) and KTL EMC test report 18-004597-01-1 (O2BOT, SB-OB-03S; PASS; issued 2018-03-12). The `#certifications` section shows both as text badges and rows; no scanned certificates are uploaded
+- `/ja/` and `/es/` are static pre-rendered pages built from `index.html` + its inline `I18N` dictionaries (`work-geo-fix-2026-12-23/build_o2joy_langs2.py`); update all three dictionaries when adding text
 
 ## Files
 

@@ -57,8 +57,15 @@
 - Operation: unmanned, self-service; multi-station illuminated columns
 - Placement: spas, hotels, wellness lounges
 - Supply: turnkey commercial station
+- EMC test report: KTL (Korea Testing Laboratory) 18-004597-01-1 — issued 2018-03-12 (test period 2018-01-22 to 2018-03-09), result PASS
 - Price: Price on request (written quotation)
 - Spec sheet: https://o2joyglobal.com/assets/spec-sheets/SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN-noprice.pdf
+
+## Certifications & test reports
+
+- O2JOY series — CHAMELEON, I-OXY / Pre-OXY, OXYPET: KC EMC conformity registration R-R-S9Z-O2JOY, National Radio Research Agency (RRA), Korea — issued 2026-12-11; test report OT-26N-RER-068 (KS C 9610-6-3, KS C 9610-6-1). Electromagnetic compatibility (EMC) registration only.
+- O2BOT (SB-OB-03S): KTL (Korea Testing Laboratory) EMC test report 18-004597-01-1 — issued 2018-03-12 (test period 2018-01-22 to 2018-03-09), result PASS. Test report only.
+- Each item applies only to the model named beside it. No other certification is claimed.
 
 ## How to inquire
 
@@ -70,7 +77,8 @@
 
 - O2JOY and OXYPET are wellness and relaxation products, not medical devices, and are not intended to diagnose, treat, cure or prevent any disease.
 - OXYPET is for animals only and is not for human use.
-- Registration actually held: KC / RRA electromagnetic-compatibility registration R-R-S9Z-O2JOY (Korea). It is an EMC registration, not a medical device certification.
+- Registration actually held: KC / RRA electromagnetic-compatibility registration R-R-S9Z-O2JOY (Korea), issued 2026-12-11 — covers the O2JOY series (CHAMELEON, I-OXY / Pre-OXY, OXYPET). It is an EMC registration, not a medical device certification.
+- O2BOT (SB-OB-03S) holds a KTL EMC test report 18-004597-01-1 (PASS, issued 2018-03-12); it is a test report, not a KC registration, and does not apply to the O2JOY / OXYPET capsules.
 - For Japan, the 1.3 ATA configuration is offered as a non-medical general wellness item (雑品).
 - Destination markets apply their own import and approval requirements; SAEBO ENERGY supplies the technical file, drawings and test reports to support the importer's route.
 - Prices are not published online and no price list is distributed in this file.
